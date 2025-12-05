@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>консоль</title>
+</head>
+<body>
+
+<script>
+function createArray(start, end) {
+  let arr = [];
+  for (let i = start; i <= end; i++) {
+    arr.push(i);
+  }
+  return arr;
+}
+console.log(" массив чисел(3, 7) =", createArray(3, 7));
+
+function contains(array, element) {
+  return array.includes(element);
+}
+console.log("есть ли элемент в массиве([1, 2, 3], 2) =", contains([1, 2, 3], 2));
+
+function addToEnd(array, element) {
+  array.push(element);
+  return array;
+}
+console.log(" элемент в конец массива([10, 20], 30) =", addToEnd([10, 20], 30));
+
+function getLastElement(array) {
+  return array[array.length - 1];
+}
+console.log("возвращает последний элемент массива([5, 6, 7]) =", getLastElement([5, 6, 7]));
+
+</script>
+</body>
+</html>
